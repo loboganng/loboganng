@@ -20,7 +20,7 @@ extreme discipline, the ability to solve complex problems under pressure.
 ## Socials
 
 <p align="left">
-  <a href="https://github.com/WolfgangNeves">
+  <a href="https://github.com/loboganng">
     <img src="https://img.shields.io/badge/GitHub-loboganng-181717?style=for-the-badge&logo=github" />
   </a>
 
