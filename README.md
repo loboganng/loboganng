@@ -1,19 +1,15 @@
 
 # Wolfgang Neves
 
-**`Backend | Fulstack`**  
+**`Backend | Fullstack`**  
 
 
-**Brazilian-German dual citizen (🇧🇷🇩🇪 EU work rights) - Native English speaker (7y Australia) - Backend Dev | French learner. Ready for remote EU roles.**
+**Brazilian-German dual citizen (🇧🇷🇩🇪 EU work rights) - Native English speaker (7y Australia) - Backend Dev**
 
-Developer in training, deliberately transitioning from **7 years 
-of heavy machinery operations and mining in Australia to software development**. 
-
-In environments where every detail mattered (mistakes = serious accidents), I learned 
-extreme discipline, the ability to solve complex problems under pressure.
+I am transitioning into software development after working in heavy machinery operations and mining, where precision, safety, clear communication, and reliable decision-making were essential every day.
 
 
-**Extremely disciplined and driven towards my goals.**
+I am currently focused on building backend applications with Node.js, Nest.js, TypeScript, REST APIs, databases. Focusing on building testable and scalable systems.
 
 <br>
 
