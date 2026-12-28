@@ -1,67 +1,38 @@
-
 # Wolfgang Neves
 
-**`Backend | Fullstack`**  
+**Backend & AI Developer** · agentic coding · TypeScript, NestJS, Java/Spring
 
+I build backend systems and LLM-powered tools, and I build them with coding agents. My daily work runs through Claude Code under rules, git hooks and skills I wrote, so the agents plan before they change anything, run the tests and open a pull request for me to review.
 
-**Brazilian-German dual citizen (🇧🇷🇩🇪 EU work rights) - Native English speaker (7y Australia) - Backend Dev**
+The public work below covers REST APIs with Clean Architecture and DDD, and an LLM agent with tools, retrieval and an eval harness. My larger projects are private, and I describe them further down.
 
-I am transitioning into software development after working in heavy machinery operations and mining, where precision, safety, clear communication, and reliable decision-making were essential every day.
+Native-level English and Portuguese · Brazilian and German citizen (EU work rights) · based in Brazil
 
+[LinkedIn](https://www.linkedin.com/in/wolfgang-neves/) · [Website](https://www.wolfneves.dev/)
 
-I am currently focused on building backend applications with Node.js, Nest.js, TypeScript, REST APIs, databases. Focusing on building testable and scalable systems.
+## Selected work
 
-<br>
+- **[translation-review-agent](https://github.com/loboganng/translation-review-agent)**: LLM agent API that reviews Portuguese to English translations of safety and mining documents. The model calls three tools (hybrid RAG over a glossary, a deterministic number and unit check, a false-friend lookup) and returns schema-validated findings. It ships with an eval harness that compares LLM-only, LLM + RAG and the full agent on 33 hand-written cases. *TypeScript, NestJS, PostgreSQL + pgvector, Zod, Vitest.*
+- **[Nest-Clean](https://github.com/loboganng/Nest-Clean)**: A DDD forum served over HTTP with NestJS. The domain layer imports nothing from NestJS or Prisma, and a lint rule enforces that. RS256 JWT authentication, with unit and end-to-end tests running in GitHub Actions. *NestJS, Prisma, PostgreSQL, Vitest.*
+- **[ForumDDD](https://github.com/loboganng/ForumDDD)**: The domain behind Nest-Clean. 18 use cases across two bounded contexts, with domain events and functional error handling. *TypeScript, Vitest.*
+- **[VacancyManager](https://github.com/loboganng/VacancyManager)**: Job-board API where companies post vacancies and candidates apply. Each user type signs in with its own JWT secret. Unit and integration tests run in GitHub Actions, and the API is documented with OpenAPI. *Java 17, Spring Boot, Spring Security, PostgreSQL.*
 
-## Socials
+## Private work
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wolfgang-neves/)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/loboganng?tab=repositories)
+These repositories are private, so there is no code to link. I am glad to walk through any of them on a call.
 
-<br>
+- **Prospector**: Lead-research platform I use for my own client outreach. It finds local businesses with a concrete reason to buy and drafts the first message with an LLM. Sending is held back by rate limits, a do-not-contact list and a human approval queue. *Python, Django, PostgreSQL.*
+- **Agent configuration**: One set of rules, git hooks and skills shared by every coding agent I use. The hooks block pushes to main, non-standard commit messages and leaked secrets, whichever agent made the commit.
+- **Self-hosted agents**: AI agents running in Docker on a home server, isolated from my personal accounts.
+- **Systems for small businesses**: Booking, storefront and automation work for local clients. Two public demos: a [salon booking system](https://www.wolfneves.dev/demo/agenda/) with fictional data, and [ConnectarES](https://connectares.vercel.app/), an MVP that connects companies with social projects.
 
-## 🛠️ Tech Stack
+## For fun
 
-### Languages & Frameworks
+- **[Bolada](https://github.com/loboganng/Bolada)**: A 3D drop-and-merge browser game. Three.js rendering, a custom 2D circle physics engine, procedural textures baked in web workers and a daily challenge seeded by the date. *JavaScript, Three.js.*
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+## Stack
 
-
-
-### Database
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-
-
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-
-
-### Methodology
-
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge&logo=kanban&logoColor=white)
-
-
-<br>
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=loboganng&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=loboganng&layout=compact&theme=tokyonight" />
-</p>
+- **Backend:** TypeScript, Node.js, NestJS, Express, Java, Spring Boot, Python, Django
+- **Data:** PostgreSQL, pgvector, Prisma, Knex, MySQL
+- **AI:** LLM agents with tool calling, RAG, evals, structured outputs, MCP, Claude Code
+- **Tooling:** Docker, GitHub Actions, Vitest, Jest, JUnit
